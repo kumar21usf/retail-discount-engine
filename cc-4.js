@@ -26,4 +26,13 @@ for (const product of products) {
     }
     product.discountedPrice = product.price * (1 - discountrate);
 }
-console.log(products);
+let customertype = "Student";
+let extradiscount = 0;
+if (customertype === "Student") {
+    extradiscount = 0.05;
+} 
+else if (customertype === "Senior") {
+    extradiscount = 0.07;
+} 
+else { extradiscount = 0.00;
+}
