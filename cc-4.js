@@ -45,3 +45,7 @@ for (let i =1; i <=3; i++){
     }
     console.log("Customer" + i + " Total: $" + carttotal.toFixed(2));
 }
+console.log("Single Product Details:");
+for (let key in products[0]) {
+    console.log(key + ": " + products[0][key]);
+}
