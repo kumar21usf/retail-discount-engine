@@ -36,3 +36,12 @@ else if (customertype === "Senior") {
 } 
 else { extradiscount = 0.00;
 }
+for (let i =1; i <=3; i++){
+    let carttotal = 0;
+    for (let product of products) {
+        let finalprice = product.discountedPrice * (1 - extradiscount);
+        carttotal += finalprice;
+        product.inventory -= 1;
+    }
+    console.log("Customer" + i + " Total: $" + carttotal.toFixed(2));
+}
