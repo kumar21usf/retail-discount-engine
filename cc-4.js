@@ -49,3 +49,9 @@ console.log("Single Product Details:");
 for (let key in products[0]) {
     console.log(key + ": " + products[0][key]);
 }
+console.log("Updated Inventory:");
+for (let product of products) {
+    for (let [key, value] of Object.entries(product)) {
+        console.log(key + ": " + value);
+    }
+}
